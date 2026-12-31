@@ -1,0 +1,11 @@
+import turtle
+t=turtle.Turtle()
+t.speed(2)
+
+def draw_square(size):
+    for i in range(4):
+        t.forward(size)
+        t.right(90)
+
+draw_square(200)
+turtle.done()
